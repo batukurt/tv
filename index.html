@@ -603,6 +603,11 @@
       bfm: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%230055a5'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='19' text-anchor='middle'%3EBFMTV%3C/text%3E%3C/svg%3E`,
       bfmbiz: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23002244'/%3E%3Ctext x='50' y='26' fill='%2300aaff' font-family='sans-serif' font-weight='bold' font-size='14' text-anchor='middle'%3EBFM BIZ%3C/text%3E%3C/svg%3E`,
       negocios: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23111'/%3E%3Ctext x='50' y='25' fill='%2300ff88' font-family='sans-serif' font-weight='bold' font-size='14' text-anchor='middle'%3ENegocios%3C/text%3E%3C/svg%3E`,
+      euronewses: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23003366'/%3E%3Ctext x='50' y='25' fill='%23fff' font-family='sans-serif' font-weight='bold' font-size='13' text-anchor='middle'%3Eeuronews.%3C/text%3E%3C/svg%3E`,
+      catinfo: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23d90429'/%3E%3Ctext x='50' y='26' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='15' text-anchor='middle'%3E3CatInfo%3C/text%3E%3C/svg%3E`,
+      sietetv: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23007f5f'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='18' text-anchor='middle'%3E7TV%3C/text%3E%3C/svg%3E`,
+      elpais: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23ffffff'/%3E%3Ctext x='50' y='26' fill='%23005689' font-family='serif' font-weight='900' font-size='16' text-anchor='middle'%3EEL PAÍS%3C/text%3E%3C/svg%3E`,
+      activatv: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%237209b7'/%3E%3Ctext x='50' y='26' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='14' text-anchor='middle'%3EACTIVA TV%3C/text%3E%3C/svg%3E`,
       zdf: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23fa7d19'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='19' text-anchor='middle'%3EZDF%3C/text%3E%3C/svg%3E`,
       wdr: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23003366'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='bold' font-size='18' text-anchor='middle'%3EWDR%3C/text%3E%3C/svg%3E`,
       prosieben: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23e2001a'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='22' text-anchor='middle'%3E7%3C/text%3E%3C/svg%3E`,
@@ -659,7 +664,58 @@
  
       // Spain
       { country: "ES", id: "NegociosTV.es", name: "Negocios TV", group: "Business", logo: LOGOS.negocios, url: "https://streaming013.gestec-video.com/hls/negociostv.m3u8" },
-      
+      { 
+        country: "ES", 
+        id: "EuronewsSpanish.es", 
+        name: "Euronews Español", 
+        group: "News", 
+        logo: LOGOS.euronewses, 
+        urls: [
+          "https://euronews-euronews-spanish-1-es.samsung.wurl.tv/playlist.m3u8",
+          "https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/euronews-spa/euronews-es.m3u8"
+        ],
+        url: "https://euronews-euronews-spanish-1-es.samsung.wurl.tv/playlist.m3u8"
+      },
+      { 
+        country: "ES", 
+        id: "3CatInfo.es", 
+        name: "3CatInfo (24h)", 
+        group: "News", 
+        logo: LOGOS.catinfo, 
+        url: "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8"
+      },
+      { 
+        country: "ES", 
+        id: "7TV.es", 
+        name: "7TV Andalucía", 
+        group: "General", 
+        logo: LOGOS.sietetv, 
+        urls: [
+          "https://especial7tv.gestec-video.com/hls/regional.m3u8",
+          "https://streaming004.gestec-video.com/hls/7TVMALAGA.m3u8"
+        ],
+        url: "https://especial7tv.gestec-video.com/hls/regional.m3u8"
+      },
+      { 
+        country: "ES", 
+        id: "ElPais.es", 
+        name: "El País TV", 
+        group: "News", 
+        logo: LOGOS.elpais, 
+        urls: [
+          "https://d35j504z0x2vu2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98b4w85lugvp4/fast-channel-el-pais/fast-channel-el-pais.m3u8",
+          "https://d35j504z0x2vu2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-sde7fypd1420w-prod/fast-channel-elconfidencial/fast-channel-elconfidencial.m3u8"
+        ],
+        url: "https://d35j504z0x2vu2.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98b4w85lugvp4/fast-channel-el-pais/fast-channel-el-pais.m3u8"
+      },
+      { 
+        country: "ES", 
+        id: "ActivaTV.es", 
+        name: "Activa TV", 
+        group: "Music", 
+        logo: LOGOS.activatv, 
+        url: "https://streamtv.mediasector.es/hls/activatv/index.m3u8"
+      },
       // Germany
       { country: "DE", id: "ntv.de", name: "n-tv", group: "News", logo: LOGOS.ntv, urls: ["https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8","https://viamotionhsi.netplus.ch/live/eds/ntv/browser-HLS8/ntv.m3u8"],url: "https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8",pinnedTop: true },
       { country: "DE", id: "ProSieben.de", name: "ProSieben", group: "General", logo: LOGOS.prosieben, url: "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8" },
