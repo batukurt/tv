@@ -25,7 +25,7 @@
       --btn-h: 46px;
     }
 
-  * {
+    * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
@@ -249,7 +249,7 @@
       gap: 6px;
       line-height: 1;
       white-space: nowrap;
-      flex: 1 1 0%; /* Dynamically share width equally */
+      flex: 1 1 0%;
       min-width: 0;
       transition: background 0.15s, border-color 0.15s, transform 0.1s;
     }
@@ -481,7 +481,7 @@
       }
 
       .unified-top-bar.drawer-open {
-        padding-right: 8px; /* On phones, channel list covers full width */
+        padding-right: 8px;
       }
 
       .np-title {
@@ -540,7 +540,7 @@
 
       <div id="toastMessage" class="toast-msg"></div>
 
-      <!-- Top Overlay Controls Bar (Dynamically shared width) -->
+      <!-- Top Overlay Controls Bar -->
       <header class="unified-top-bar" id="unifiedTopBar">
         <div class="brand-signal">
           <div class="live-dot" title="AFL TV Live Stream"></div>
@@ -602,7 +602,11 @@
       cnbc: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23003366'/%3E%3Ctext x='50' y='26' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='18' text-anchor='middle'%3ECNBC%3C/text%3E%3C/svg%3E`,
       bfm: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%230055a5'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='19' text-anchor='middle'%3EBFMTV%3C/text%3E%3C/svg%3E`,
       bfmbiz: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23002244'/%3E%3Ctext x='50' y='26' fill='%2300aaff' font-family='sans-serif' font-weight='bold' font-size='14' text-anchor='middle'%3EBFM BIZ%3C/text%3E%3C/svg%3E`,
+      bx1: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%239A4751'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='19' text-anchor='middle'%3EBX1%3C/text%3E%3C/svg%3E`,
+      trendsz: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%231e3a8a'/%3E%3Ctext x='50' y='25' fill='%23fff' font-family='sans-serif' font-weight='800' font-size='14' text-anchor='middle'%3ETRENDS Z%3C/text%3E%3C/svg%3E`,
+      rts1: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23AF001E'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='18' text-anchor='middle'%3ERTS 1%3C/text%3E%3C/svg%3E`,
       negocios: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23111'/%3E%3Ctext x='50' y='25' fill='%2300ff88' font-family='sans-serif' font-weight='bold' font-size='14' text-anchor='middle'%3ENegocios%3C/text%3E%3C/svg%3E`,
+      rtve24h: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23dc2626'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='20' text-anchor='middle'%3E24h%3C/text%3E%3C/svg%3E`,
       prosieben: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23e2001a'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='22' text-anchor='middle'%3E7%3C/text%3E%3C/svg%3E`,
       rtl: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23002f6c'/%3E%3Ctext x='50' y='27' fill='%23fff' font-family='sans-serif' font-weight='bold' font-size='18' text-anchor='middle'%3ERTL%3C/text%3E%3C/svg%3E`,
       cnews: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23c8102e'/%3E%3Ctext x='50' y='26' fill='%23fff' font-family='sans-serif' font-weight='bold' font-size='15' text-anchor='middle'%3ECNEWS%3C/text%3E%3C/svg%3E`,
@@ -613,7 +617,9 @@
       tgrt: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23cc0000'/%3E%3Ctext x='50' y='26' fill='%23fff' font-family='sans-serif' font-weight='bold' font-size='15' text-anchor='middle'%3ETGRT%3C/text%3E%3C/svg%3E`,
       ftv: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23000'/%3E%3Ctext x='50' y='27' fill='%23f59e0b' font-family='sans-serif' font-weight='900' font-size='17' text-anchor='middle'%3EFTV%3C/text%3E%3C/svg%3E`,
       trthaber: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23b91c1c'/%3E%3Ctext x='50' y='26' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='13' text-anchor='middle'%3ETRT HABER%3C/text%3E%3C/svg%3E`,
-      vevopop: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23111827'/%3E%3Ctext x='50' y='18' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='12' text-anchor='middle'%3Evevo%3C/text%3E%3Ctext x='50' y='32' fill='%23ec4899' font-family='sans-serif' font-weight='800' font-size='12' text-anchor='middle'%3EPOP%3C/text%3E%3C/svg%3E`,    
+      vevopop: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23111827'/%3E%3Ctext x='50' y='18' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='12' text-anchor='middle'%3Evevo%3C/text%3E%3Ctext x='50' y='32' fill='%23ec4899' font-family='sans-serif' font-weight='800' font-size='12' text-anchor='middle'%3EPOP%3C/text%3E%3C/svg%3E`,
+      m6: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23e11d48'/%3E%3Ctext x='50' y='28' fill='%23fff' font-family='sans-serif' font-weight='900' font-size='22' text-anchor='middle'%3EM6%3C/text%3E%3C/svg%3E`,
+      mtv: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%23facc15'/%3E%3Ctext x='50' y='27' fill='%23000' font-family='sans-serif' font-weight='900' font-size='20' text-anchor='middle'%3EMTV%3C/text%3E%3C/svg%3E`
     };
 
     function getChannelLogo(ch) {
@@ -647,9 +653,25 @@
       { country: "FR", id: "BFMTechCo.fr", name: "BFM Tech & Co", group: "Science", logo: LOGOS.bfm, url: "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?end=END&start=LIVE" },
       { country: "FR", id: "BFMTV.fr", name: "BFM TV", group: "News", logo: LOGOS.bfm, url: "https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?end=END&start=LIVE" },
       { country: "FR", id: "BFM2.fr", name: "BFM 2", group: "News", logo: LOGOS.bfm, url: "https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8" },
+      { country: "FR", id: "BX1.be", name: "BX1", group: "News", logo: LOGOS.bx1, url: "https://59959724487e3.streamlock.net/stream/live/playlist.m3u8" },
+      { country: "FR", id: "RTS1.ch", name: "RTS 1", group: "General", logo: LOGOS.rts1, url: "https://n-2-2.eu.cdn-redge.media/livehls/oeu/mt/live/rts_un/live.livx/playlist.m3u8" },
+      { country: "FR", id: "TrendsZ.be", name: "Trends Z", group: "Business", logo: LOGOS.trendsz, url: "https://d1hz1p2gea2zy4.cloudfront.net/live/rmgtv/RMG-TRENDSZFR-LIVE/index.m3u8" },
  
       // Spain
       { country: "ES", id: "NegociosTV.es", name: "Negocios TV", group: "Business", logo: LOGOS.negocios, url: "https://streaming013.gestec-video.com/hls/negociostv.m3u8" },
+      { 
+        country: "ES", 
+        id: "24h.es", 
+        name: "24h", 
+        group: "News", 
+        logo: LOGOS.rtve24h, 
+        urls: [
+          "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8",
+          "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
+          "https://ztnr.rtve.es/ztnr/1694255.m3u8"
+        ],
+        url: "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8"
+      },
 
       // Germany
       { country: "DE", id: "ProSieben.de", name: "ProSieben", group: "General", logo: LOGOS.prosieben, url: "https://dash4.antik.sk/live/test_pro_sieben_tizen/playlist.m3u8" },
@@ -678,7 +700,15 @@
         logo: `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40'%3E%3Crect width='100' height='40' fill='%236b21a8'/%3E%3Ctext x='50' y='18' fill='%23fef08a' font-family='sans-serif' font-weight='bold' font-size='11' text-anchor='middle'%3EAKŞAM%3C/text%3E%3Ctext x='50' y='32' fill='%23ffffff' font-family='sans-serif' font-weight='900' font-size='12' letter-spacing='1' text-anchor='middle'%3ESEFASI%3C/text%3E%3C/svg%3E`, 
         url: "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
       },
-{ 
+      {
+        country: "SPECIAL",
+        id: "MTV.us",
+        name: "MTV",
+        group: "Music & Entertainment",
+        logo: LOGOS.mtv,
+        url: "http://23.237.104.106:8080/USA_MTV/index.m3u8"
+      },
+      { 
         country: "SPECIAL", 
         id: "VevoPop.special", 
         name: "Vevo Pop", 
@@ -701,7 +731,7 @@
         ],
         url: "https://amg01079-cinevault-cinevaultwesterns-rokuus-1033.playouts.now.amagi.tv/playlist/amg01079-cinevault-cinevaultwesterns-rokuus/playlist.m3u8"
       },
-       { 
+      { 
         country: "SPECIAL", 
         id: "AFLSakSakTV.special", 
         name: "ŞakŞak TV", 
@@ -714,7 +744,15 @@
         ],
         url: "https://fash1043.cloudycdn.services/sl-1043/stream_2048.m3u8"
       },
-  ];
+      {
+        country: "SPECIAL",
+        id: "M6.fr",
+        name: "M6",
+        group: "General",
+        logo: LOGOS.m6,
+        url: "https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8"
+      },
+    ];
 
     // DOM References
     const appContainer = document.getElementById('app');
@@ -979,10 +1017,7 @@
 
       npTitle.textContent = ch.name;
       npCategoryText.textContent = ch.group;
-      npTitle.textContent = ch.name;
-      npCategoryText.textContent = ch.group;
       npLogo.src = getChannelLogo(ch);
-      npResBadge.classList.remove('active');
       npResBadge.classList.remove('active');
 
       updateActiveItemStyles();
